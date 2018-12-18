@@ -4,7 +4,7 @@ For now, we have spotted very few such examples, but it would be useful to have 
 
 ####Examples:
 
-[LAV003-C-00157-292](https://cert.provinz.bz.it/services/kksSearch/image?size=l&file=LAV003-C-00157-292.jpg&mus=LAV) and [LAV003-C-00158-292](https://cert.provinz.bz.it/services/kksSearch/image?size=l&file=LAV003-C-00158-292.jpg&mus=LAV)
+[LAV003-C-00157-292](https://cert.provinz.bz.it/services/kksSearch/image?size=l&file=LAV003-C-00157-292.jpg&mus=LAV) and [LAV003-C-00158-292](https://cert.provinz.bz.it/services/kksSearch/image?size=l&file=LAV003-C-00158-292.jpg&mus=LAV). [Click here to see compared jsonsn in browser](https://jsoncompare.com/#!/diff/id=6766e99d69509184bcb02bd6222494da/)
 
 [LAV003-BA-03909a-281](https://cert.provinz.bz.it/services/kksSearch/image?size=l&file=LAV003-BA-03909a-281.jpg&mus=LAV) and [LAV003-BA-03909b-281](https://cert.provinz.bz.it/services/kksSearch/image?size=l&file=LAV003-BA-03909b-281.jpg&mus=LAV)
 

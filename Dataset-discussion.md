@@ -1,9 +1,11 @@
 ### Multiple copies of same pictures
 Sometimes you can find almost identical pictures (with maybe different light). Whether it's 2 digital versions of 2 different almost identical pictures or the same picture, there is no way to understand just looking at the dataset in json format (or at least not obvious) that these photos are very similar/identical.
 For now, we have spotted very few such examples, but it would be useful to have some strategy how to handle such cases if such situations occur when more photos are added to the dataset.
-Examples:
+####Examples:
+
 [LAV003-C00157-292](https://cert.provinz.bz.it/services/kksSearch/image?size=l&file=LAV003-C00157-292.jpg&mus=LAV) and [LAV003-C00158-292](https://cert.provinz.bz.it/services/kksSearch/image?size=l&file=LAV003-C00158-292.jpg&mus=LAV)
-[LAV003-BA-03909a-281](https://cert.provinz.bz.it/services/kksSearch/image?size=l&file=LAV003-BA-03909a-281.jpg&mus=LAV) and [LAV003-BA-03909a-281](https://cert.provinz.bz.it/services/kksSearch/image?size=l&file=LAV003-BA-03909a-281.jpg&mus=LAV)
+
+[LAV003-BA-03909a-281](https://cert.provinz.bz.it/services/kksSearch/image?size=l&file=LAV003-BA-03909a-281.jpg&mus=LAV) and [LAV003-BA-03909b-281](https://cert.provinz.bz.it/services/kksSearch/image?size=l&file=LAV003-BA-03909b-281.jpg&mus=LAV)
 
 ### German language in Italian fields
 We found some Italian fields (the ones which names end with '_it') containing german text. 

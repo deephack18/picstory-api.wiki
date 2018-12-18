@@ -22,6 +22,27 @@ We found some Italian fields (the ones which names end with '_it') containing ge
 Version: DE-1.00 - Datum: 30.01.2018 - Autor: Südtiroler Informatik AG)
 
 don't describe the following fields:
+* public
+* external
+* CL_de
+* CL_it
+* TI_de
+* TI_it
+* io_de
+* io_it
+* RI_de
+* RI_it
+* VV_de_syn
+* VV_it_syn
+
+errors:
+* Priref -> priref
+
+not found
+* OC_de
+* OC_it
+* OC_de_syn
+* OC_it_syn
 
 
 *Some other points are not directly any deficiencies in the dataset but were mentioned by us.*

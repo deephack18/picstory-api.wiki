@@ -2,7 +2,7 @@
 Sometimes you can find almost identical pictures (with maybe different light). Whether it's 2 digital versions of 2 different almost identical pictures or the same picture, there is no way to understand just looking at the dataset in json format (or at least not obvious) that these photos are very similar/identical.
 For now, we have spotted very few such examples, but it would be useful to have some strategy how to handle such cases if such situations occur when more photos are added to the dataset.
 
-####Examples:
+#### Examples:
 
 [LAV003-C-00157-292](https://cert.provinz.bz.it/services/kksSearch/image?size=l&file=LAV003-C-00157-292.jpg&mus=LAV) and [LAV003-C-00158-292](https://cert.provinz.bz.it/services/kksSearch/image?size=l&file=LAV003-C-00158-292.jpg&mus=LAV). Click [here](https://jsoncompare.com/#!/diff/id=6766e99d69509184bcb02bd6222494da/) to see compared jsons in browser
 
@@ -21,7 +21,7 @@ We found some Italian fields (the ones which names end with '_it') containing ge
 [The API docs](http://dati.retecivica.bz.it/dataset/456f4b5f-b96e-45ec-ae23-d93c37a2d069/resource/8940bb40-c777-4a8d-9603-dcf08b1d7835/download/pbz-anwendungwebservicelichtbild.pdf) (Anleitung zur Verwendung des Webservice “Kulturschatz Lichtbild” Seite 8/8
 Version: DE-1.00 - Datum: 30.01.2018 - Autor: Südtiroler Informatik AG)
 
-don't describe the following fileds:
+don't describe the following fields:
 
 
 *Some other points are not directly any deficiencies in the dataset but were mentioned by us.*

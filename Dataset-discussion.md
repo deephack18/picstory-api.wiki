@@ -14,19 +14,48 @@ We found some Italian fields (the ones which names end with '_it') containing ge
 #### Addresses
 ```json
 {
-"CP_it":["Bozen, Froschbrunnen"],
-"IN":"LAV032-0761"
-}
+        "B1p":["LAV032-0805.jpg"],
+        "CP_it":["Schloss Maretsch"]}
 
  {
         "B1p":["LAV003-C-00231-269.jpg"],
         "CP_it":["Bozen, Gerichtsplatz"]}
+{
+        "B1p":["LAV032-0818.jpg"],
+        "CP_it":["Kirche St. Johann, Bozen"]}
+```
+#### Objektbezeichnung 
+```json
+{
+        "B1p":["LAV003-C-00203-2001.jpg"],
+        "OB_it":["fotografie"]}
+l
+
 ```
 
-#### Historisch kritische Angaben
+#### Historisch kritische Angaben (Iscrizione sulla scatola)
 ```json
 {"IN": "LAV003-BA-05066-24-292.jpg",
 "B3_it":["Beschriftung auf Schachtel: Exponiert. Landschaften"]}
+```
+##### Beschreibung
+```json
+{
+        "B1p":["LAV039-01265.jpg"],
+        "BE_it":["Bergbauernhof in Tötschling"]},
+      {
+        "B1p":["LAV039-01266.jpg"],
+        "BE_it":["Hof in St. Josef am See, Kaltern."]},
+      {
+        "B1p":["LAV039-01267.jpg"],
+        "BE_it":["Sonnenuhr in Graun."]},
+      {
+        "B1p":["LAV039-01268.jpg"],
+        "BE_it":["Hof in Felthurns."]},
+      {
+        "B1p":["LAV039-01269.jpg"],
+        "BE_it":["Blick auf Oberonach im Gadertal"]}
+...
 ```
 
 ### Some fields are not mentioned in API docs

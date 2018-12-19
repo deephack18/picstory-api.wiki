@@ -12,8 +12,21 @@ For now, we have spotted very few such examples, but it would be useful to have 
 We found some Italian fields (the ones which names end with '_it') containing german text. 
 
 #### Addresses
+```json
+{
+"CP_it":["Bozen, Froschbrunnen"],
+"IN":"LAV032-0761"
+}
+
+ {
+        "B1p":["LAV003-C-00231-269.jpg"],
+        "CP_it":["Bozen, Gerichtsplatz"]}
 ```
 
+#### Historisch kritische Angaben
+```json
+{"IN": "LAV003-BA-05066-24-292.jpg",
+"B3_it":["Beschriftung auf Schachtel: Exponiert. Landschaften"]}
 ```
 
 ### Some fields are not mentioned in API docs

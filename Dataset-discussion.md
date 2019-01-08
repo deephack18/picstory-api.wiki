@@ -1,7 +1,7 @@
 Below we provide a list of things which drew our attention and which we would like to discuss (from more objective and general to more subjective and PicStory specific)
 
 ### German language in Italian fields
-There are some Italian fields (the ones whose names end with '\_it') containing german text. 
+There are some Italian fields (the ones whose names end with '\_it') containing german text. Below are some examples which we came across.
 
 ##### Addresses
 ```json
@@ -20,9 +20,8 @@ There are some Italian fields (the ones whose names end with '\_it') containing 
 ```json
 {
         "B1p":["LAV003-C-00203-2001.jpg"],
-        "OB_it":["fotografie"]}
-l
-
+        "OB_it":["fotografie"]
+}
 ```
 
 ##### Historisch kritische Angaben
@@ -78,7 +77,7 @@ The fields below are described in the API docs, but **not found in the dataset**
 
 
 ### Multiple copies of same pictures
-One can find almost identical images (with maybe different lighting) in the dataset. Whether they are two digital versions of two different almost identical pictures or the same picture, we did not find a way (at least an obvious way) to understand that these photos are very similar/identical by just looking at the dataset in JSON format.
+One can find almost identical images (with maybe different lighting) in the dataset. Whether they are two digital versions of two different almost identical pictures or the same picture, we did not find a way (at least an obvious way) to understand if these photos are similar/identical by just looking at the dataset in JSON format.
 
 For now, we have spotted very few such examples. However, it would be useful to have some strategy on how to handle such cases if such situations occur in case more photos are added to the dataset.
 
@@ -90,13 +89,13 @@ For now, we have spotted very few such examples. However, it would be useful to 
 
 ### Differentiation between landscapes and portraits
 
-We did not find how we could determine in an automated way whether a picture is a portrait or a landscape. For now, we can infer this information from some fields like title and GPS coordinates (Portraits usually have some fixed coordinates). It would be easier and more robust to have a separate field which would clearly state to which category the picture belongs. 
+We did not find how we could determine in an automated way whether a picture is a portrait or a landscape. For now, we can infer this information from some fields like title and GPS coordinates (portraits usually have some fixed coordinates). It would be easier and more robust to have a separate field which would clearly state to which category the picture belongs. 
 
 ### Location
 
 Sometimes, it would be good to have more precise GPS coordinates of a depicted object. We picked out 2 cases which drew our attention:
 
-- Coordinates of an object in a small town. In bigger cities (like Bolzano), the GPS coordinates of objects/buildings/etc. are precise. However, all the photos from smaller towns have the coordinates of the town, not particular objects;
+- Coordinates of an object in a small town. In bigger cities (like Bolzano), the GPS coordinates of objects/buildings/etc. are precise. However, all the photos from smaller towns have the coordinates of the town, not of particular objects;
 
 - The coordinates are the ones of the place depicted, not of the area from where the picture was taken (This point is somewhat specific to the task of PicStory). For example, the photo of Rosengarten view from Karersee has the GPS coordinates of Rosengarten
 
@@ -104,4 +103,4 @@ Sometimes, it would be good to have more precise GPS coordinates of a depicted o
 
 PicStory needs some information to be shown to the user along with the photo. This should be more than just a title but not too much information.
 
-Currently, there are multiple fields (title, description, historically critical data) from which such information can be taken. However, for different pictures, the same field can contain data that looks completely different. Moreover, these fields are often empty. So, it is not clear how this data can be automatically combined to make a good description.
+Currently, there are multiple fields (title, description, historically critical data) from which such information can be extracted. However, for different pictures, the same field can contain data that looks completely different. Moreover, these fields are often empty. So, it is not clear how this data can be automatically combined to make a good description.
